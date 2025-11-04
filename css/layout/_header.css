@@ -1,0 +1,79 @@
+/* ARQUIVO: css/layout/_header.css */
+
+.main-header {
+  background-color: white;
+  padding: var(--spacing-md) 0;
+  box-shadow: var(--box-shadow);
+}
+
+.main-header .container {
+  /* Especificação: Utilizar flexbox para componentes internos */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+
+.main-nav ul {
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.main-nav a {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-speed), 
+              background-color var(--transition-speed);
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  color: var(--color-primary);
+  background-color: var(--color-neutral-light);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+}
+
+
+.nav-item {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  min-width: 200px;
+  z-index: 10;
+}
+
+
+.nav-item:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  width: 100%;
+}
+
+/* Menu Hambúrguer - Escondido no desktop */
+.hamburger-menu {
+  display: none; /* Esse só aparece no mobile */
+  cursor: pointer;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--color-primary);
+}

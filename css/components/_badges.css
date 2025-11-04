@@ -1,0 +1,22 @@
+/* ARQUIVO: css/components/_badges.css */
+/* Sistema de badges e tags*/
+
+.badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: var(--border-radius);
+  color: white;
+  background-color: var(--color-secondary);
+}
+
+.badge-warning {
+  background-color: var(--color-accent);
+  color: var(--color-text-primary);
+}
+
+.badge-error {
+  background-color: var(--color-feedback-error);
+}

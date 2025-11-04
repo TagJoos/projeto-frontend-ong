@@ -1,0 +1,49 @@
+/* ARQUIVO: css/base/_variables.css */
+
+/* Usar a pseudo-classe :root para declarar variáveis globais.
+   Vou usar elas em todo o projeto.*/
+
+
+:root {
+  /* Especificação: Paleta de cores - (Fonte: Cretive Cloud, Adobe)*/
+
+  --color-primary: #007BFF;       /* Azul principal */
+  --color-primary-dark: #0056b3;  /* Para hover de botões */
+  --color-secondary: #28a745;     /* Verde secundário (ex: doações) */
+  --color-accent: #FFC107;        /* Amarelo para destaques */
+  
+  --color-text-primary: #333333;  /* Cor principal do texto */
+  --color-text-secondary: #555555;/* Cor de texto mais clara */
+  
+  --color-neutral-light: #f8f9fa; /* Fundo claro (quase branco) */
+  --color-neutral-medium: #dee2e6;/* Bordas, divisórias */
+  --color-neutral-dark: #212529;  /* Fundo escuro (ex: footer) */
+  
+  --color-feedback-error: #DC3545; /* Vermelho para erros */
+  --color-feedback-success: #28a745;/* Verde para sucesso */
+
+  /* Especificação: Sistema de Espaçamento Modular (Base 8px) (Fonte: Ai)*/
+
+  --spacing-xs: 4px;   /* Extra pequeno (metade de 8) */
+  --spacing-sm: 8px;   /* Pequeno */
+  --spacing-md: 16px;  /* Médio */
+  --spacing-lg: 24px;  /* Grande */
+  --spacing-xl: 32px;  /* Extra Grande */
+  --spacing-xxl: 48px; /* Extra Extra Grande */
+  --spacing-xxxl: 64px;/* Extra Extra Extra Grande */
+
+  /* Especificação: Tipografia Hierárquica
+    Usar 'rem' para acessibilidade. 1rem = 16px (padrão do navegador)*/
+
+  --font-size-xs: 0.75rem;  /* 12px - para tags, badges */
+  --font-size-sm: 0.875rem; /* 14px - texto pequeno, legendas */
+  --font-size-base: 1rem;   /* 16px - texto principal (parágrafos) */
+  --font-size-md: 1.25rem;  /* 20px - subtítulos (h3) */
+  --font-size-lg: 1.75rem;  /* 28px - títulos médios (h2) */
+  --font-size-xl: 2.5rem;   /* 40px - títulos principais (h1) */
+  
+  /* Outras variáveis úteis */
+  --border-radius: 4px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --transition-speed: 0.3s ease;
+}

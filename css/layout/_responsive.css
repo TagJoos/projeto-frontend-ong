@@ -1,0 +1,81 @@
+/* ARQUIVO: css/layout/_responsive.css */
+
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+/* 3. Médio (md) - 768px e acima */
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+  
+  
+  .md-col-span-6 { grid-column: span 6; }
+}
+
+/* 4. Grande (lg) - 992px e acima */
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+
+  
+  .lg-col-span-4 { grid-column: span 4; }
+  .lg-col-span-8 { grid-column: span 8; }
+}
+
+/* 5. Extra Grande (xl) - 1200px e acima */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+
+
+.main-nav {
+  display: none; 
+
+}
+
+
+@media (min-width: 992px) {
+  .hamburger-menu {
+    display: none;
+  }
+  
+  .main-nav {
+    display: block;
+  }
+
+  .main-nav ul {
+    display: flex;
+  }
+}
+
+
+@media (max-width: 991.98px) {
+  .hamburger-menu {
+    display: block;
+  }
+  
+
+  .main-nav.is-active {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: var(--box-shadow);
+    padding: var(--spacing-md);
+  }
+  
+
+  .main-nav.is-active ul {
+    flex-direction: column;
+  }
+}
